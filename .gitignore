@@ -1,0 +1,29 @@
+### Visual Studio ###
+vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+### Build Results ###
+bin/
+obj/
+artifacts/
+msbuild.log
+*.binlog
+### NuGet ###
+*.nupkg
+packages/
+### OS-Specific ###
+DS_Store
+Thumbs.db
+### Node.js Modules ###
+node_modules/
+### Python Virtual Environments ###
+venv/
+### Azure Storage Emulator ###
+**/.azurite/*
+### IDE-Specific ###
+idea/
+vscode/
+
+.vs/

@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Docs/">
+    <File Path="Docs/fluxo_autenticacao_oidc.png" />
+  </Folder>
+  <Folder Name="/DuendeIDS/">
+    <Project Path="AspireIdentity/DuendeIDS/DuendeIDS.csproj" />
+    <Project Path="DuendeIDS.DataAccess/DuendeIDS.DataAccess.csproj" Id="ee927548-449b-4c68-bc3a-6df4b8d31891" />
+  </Folder>
+  <Project Path="AspireIdentity/AspireIdentity.AppHost/AspireIdentity.AppHost.csproj" />
+  <Project Path="AspireIdentity/AspireIdentity.ServiceDefaults/AspireIdentity.ServiceDefaults.csproj" />
+  <Project Path="front-bff/front-bff.csproj" Id="d8ba8b6f-fc4b-4067-8bfb-dd534ec427bf" />
+  <Project Path="front-end/front-end.csproj" Id="23469762-9f6e-4028-8a1b-89c7b35b3d75" />
+</Solution>
